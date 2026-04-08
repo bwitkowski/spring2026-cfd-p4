@@ -1,0 +1,21 @@
+version: 0.2
+
+phases:
+    install:
+        runtime-versions:
+            nodejs: 24
+        commands:
+            - echo installing nodeJS version 24...
+    pre_build:
+        commands:
+            - echo installing dependencies...
+            - npm install
+    build:
+        commands:
+            - echo building the app...
+            - npm run build
+artifacts:
+    files:
+        - "**/*"
+    discard-paths: no
+    base-directory: build
