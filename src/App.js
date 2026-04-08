@@ -11,7 +11,7 @@ function App() {
         <p>
           Edit <code>src/App.js</code> and save to reload.
         </p>
-        <h1>Bryan Witkowski</h1>
+        <h1>Bryan Witkowski - Spring 2026 Madison College</h1>
         <a
           className="App-link"
           href="https://reactjs.org"
